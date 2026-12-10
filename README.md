@@ -1,8 +1,6 @@
-# GaitScope v1.0
+# GaitScope
 
 ### A Unified Platform for Movement Analysis
-
-GaitScope is a MATLAB-based movement analysis application developed by University of Delaware Biomedical Engineering Interdisciplinary Engineering Capstone Team 204 in collaboration with MathWorks.
 
 The application provides an accessible, user-friendly platform for analyzing and comparing movement data from OpenCap and Kinovea in one place, without requiring programming experience or switching between multiple software tools.
 
@@ -119,7 +117,6 @@ Do not disable your computer's security settings.
 - Megan Hartig
 - Desiree Binns
 
-**Faculty Advisor:** Dr. Ashutosh Khandha
 
 **Industry Sponsor:** MathWorks
 
